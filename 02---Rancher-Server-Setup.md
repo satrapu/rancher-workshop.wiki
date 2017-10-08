@@ -14,5 +14,5 @@ This page details how to start an instance of a Rancher server.
     ````bash
     docker logs -f rs
     ````
-1. Go to Rancher UI: http://<RANCHER_SERVER_HOST_IP_ADDRESS>:8080
-    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/02/image2017-8-20_15-3-9.png)
+1. Go to Rancher UI: http://<RANCHER_SERVER_HOST_IP_ADDRESS>:8080  
+   <img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/02/image2017-8-20_15-3-9.png" width="100px" height="100px"/>
