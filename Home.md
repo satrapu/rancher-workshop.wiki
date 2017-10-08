@@ -1,1 +1,2 @@
-Welcome to the rancher-workshop wiki!
+Here you can find the content of the "Rancher Workshop" session which took place in Cluj-Napoca on September 7th 2017, during the "Java Technical Group Day #5" iQuest internal event.  
+The purpose of this workshop is to provide a __basic__ understanding of Rancher as a container management platform.
