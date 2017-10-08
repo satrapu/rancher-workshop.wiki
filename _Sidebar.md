@@ -1,3 +1,4 @@
+* [[Home|Home]]
 * [[Prerequisites|Prerequisites]]
 * [[Basic Scenarios|Basic Scenarios]]
     * [[01 - Rancher Hosts Setup|01 - Rancher Hosts Setup]]
