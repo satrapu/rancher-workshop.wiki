@@ -1,4 +1,4 @@
-This page displays advanced scenarios one should cover in order to start using Rancher beyond its basics.  
+This page displays advanced scenarios one should cover in order to start using Rancher v1.x beyond its basics.  
 
 * [[01 - Monitor an Environment|01 - Monitor an Environment]]
 * [[02 - Use Secrets|02 - Use Secrets]]
