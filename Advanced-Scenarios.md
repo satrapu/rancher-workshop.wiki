@@ -1,0 +1,1 @@
+This page displays advanced scenarios one should cover in order to start using Rancher beyond its basics.
