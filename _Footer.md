@@ -1,1 +1,1 @@
- [![iQuest Logo](http://www.iquestgroup.com/en/wp-content/themes/iQuestMainSite/images/common/iquest-retina-244px.png)](http://www.iquestgroup.com/en/wp-content/themes/iQuestMainSite/images/common/iquest-retina-244px.png)
+ [![iQuest Logo](http://www.iquestgroup.com/en/wp-content/themes/iQuestMainSite/images/common/iquest-retina-244px.png)](http://www.iquestgroup.com/en/)
