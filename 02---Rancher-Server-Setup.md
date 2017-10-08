@@ -1,5 +1,7 @@
 This page details how to start an instance of a Rancher server.  
+
 *More information can be found [here](http://rancher.com/docs/rancher/v1.6/en/installing-rancher/installing-server/#single-container).*  
+
 1. Connect to the VM to host Rancher server using ssh
     ````bash
     docker-machine ssh rs
