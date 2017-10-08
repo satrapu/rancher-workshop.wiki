@@ -1,1 +1,1 @@
-This page displays basic scenarios one must cover in order to start using Rancher.
+This section contains basic scenarios one must cover in order to start using Rancher.
