@@ -1,4 +1,4 @@
-This section contains basic scenarios one must cover in order to start using Rancher.  
+This section contains basic scenarios one must cover in order to start using Rancher v1.x.  
 
 * [[01 - Rancher Hosts Setup|01 - Rancher Hosts Setup]]
 * [[02 - Rancher Server Setup|02 - Rancher Server Setup]]
