@@ -12,7 +12,7 @@ Running a standalone container may prove useful for maintenance tasks, where you
     1. Description: My first adhoc container running on Rancher!
     1. Image: alpine
     1. Command tab → Command: tail -f /dev/null
-        1. This will force the container to remain in running state after start-up so that one may execute shell commands, view container logs or interact with it in other any way  
+        1. This will force the container to remain in running state after start-up so that one may execute shell commands, view container logs or interact with it in any other way  
 
     ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/06/image2017-8-20_16-15-47.png)
 1. Click the bottom button "Create" to have Rancher starting the container
