@@ -1,1 +1,1 @@
- [![iQuest Logo](http://www.iquestgroup.com/en/wp-content/themes/iQuestMainSite/images/common/iquest-retina-244px.png)](http://www.iquestgroup.com/en/)
+ [![iQuest Logo](https://github.com/satrapu/rancher-workshop/blob/master/images/iquest-footer.jpg)](http://www.iquestgroup.com/en/)
