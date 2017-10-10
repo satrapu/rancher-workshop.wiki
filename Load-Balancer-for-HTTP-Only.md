@@ -36,8 +36,11 @@ This page details how to setup a load balancer to distribute HTTP requests made 
 1. Update both DokuWiki services to use a different HTTP port: 8081, respectively 8082
 1. Go to menu → Stacks → User
 1. Click the dokuwiki-server link from dokuwiki1 stack
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-26-20.png)
 1. From the service top right menu, click "Upgrade"
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-27-19.png)
 1. Change only one field: Public Host Port to 8081, then click "Upgrade" button
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-28-53.png)
 1. Rancher will stop the container of the existing service and will create another one with the new settings
 1. Click the service top right menu → Finish Upgrade; this will remove the old container
 1. Do the same for dokuwiki-server link from dokuwiki2 stack; set Public Host Port field to 8082
