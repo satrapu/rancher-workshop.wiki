@@ -4,7 +4,9 @@ This page details how to setup a load balancer to distribute requests made again
 
 1. Go to Rancher UI
 1. Upgrade service dokuwiki1 by adding one label: dokuwiki=blue
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/c/image2017-8-23_22-17-37.png)
 1. Upgrade service dokuwiki2 by adding one label: dokuwiki=red
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/c/image2017-8-23_22-17-50.png)
 1. Edit the [[Load Balancer for HTTP and HTTPS|Load Balancer for HTTP and HTTPS]] and add 2 Selector Rules
    1. Selector Rule 1
       1. Access: Public
