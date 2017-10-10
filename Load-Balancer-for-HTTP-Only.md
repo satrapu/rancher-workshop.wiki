@@ -42,12 +42,17 @@ This page details how to setup a load balancer to distribute HTTP requests made 
 1. Change only one field: Public Host Port to 8081, then click "Upgrade" button
     ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-28-53.png)
 1. Rancher will stop the container of the existing service and will create another one with the new settings
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-31-49.png)
 1. Click the service top right menu → Finish Upgrade; this will remove the old container
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-32-23.png)
 1. Do the same for dokuwiki-server link from dokuwiki2 stack; set Public Host Port field to 8082
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-33-29.png)
 1. The load balancer service should be running OK by now
 1. Click the "80/tcp" link from its Port field to navigate to one DokuWiki instance
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-41-5.png)
 1. Refresh page several times and you'll see you cannot tell which DokuWiki instance is in fact serving the request, so we need to visit each DokuWiki instance and create a page with a specific title to be used as a discriminator
 1. Go to dokuwiki-server service from dokuwiki1 stack and click the Host IP link associated with Port 8081
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-43-24.png)
 1. Create a page inside the DokuWiki instance
 1. Add one phrase using Heading 1: DokuWiki Instance #1
 1. Do the same for dokuwiki-server service from dokuwiki2 stack, just change the phrase to "DokuWiki Instance #2"
