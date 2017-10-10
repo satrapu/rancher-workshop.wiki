@@ -33,9 +33,10 @@ Passing sensitive data (e.g. credentials, certificates, etc.) to containers shou
       1. This will force the container to remain in running state after start-up so that one may execute shell commands,   view container logs or interact with it in other any way
    1. Secrets tab → Add Secret: choose tgd5 and optionally can set an alias, via As Name field  
     *If the "As Name" field was not set, the secret will be available at path: /run/secrets/tgd5.*  
-    *In the "As Name" field was set to "my_secret", the secret value will be available at path: /run/secrets/my_secret.*  
+    *If the "As Name" field was set to "my_secret", the secret value will be available at path: /run/secrets/my_secret.*  
        ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/02/image2017-8-20_20-3-15.png)
 1. Click the "Create" button
 1. Once the container is running, go to container top right menu and select "Execute Shell"
    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/02/image2017-8-20_20-4-58.png)
 1. Inside the console, type "cat /run/secrets/my_secret" to print the secret value
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/02/image2017-8-20_20-5-54.png)
