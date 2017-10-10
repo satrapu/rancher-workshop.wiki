@@ -31,7 +31,7 @@ This page details how to run Rancher server and 2 agents on VMs created via Orac
        <td rowspan="3">
          <ul>
            <li>VirtualBox → VM Settings → Network → Adapter 1: NAT</li>
-           <li>VirtualBox → VM Settings → Network → Adapter 2: Bridges Adapter</li>
+           <li>VirtualBox → VM Settings → Network → Adapter 2: Bridged Adapter</li>
           </ul>
         </td>
       </tr>
@@ -51,3 +51,24 @@ This page details how to run Rancher server and 2 agents on VMs created via Orac
       </tr>
    </tbody>
 </table
+
+Hard disk file type: VDI (VirtualBox Disk Image)  
+Storage on physical hard disk: Dynamically allocated  
+
+## VirtualBox VM Installation Steps
+*In case your host is running Windows 10 Pro + Hyper-V, please remove this hypervisor before running any VirtualBox VMs!*  
+1. Specify name and operating system
+1. Specify file location
+1. Specify amount of RAM
+1. Specify number of CPU cores
+1. Enable network adapter: NAT
+1. Enable network adapter: Bridged Adapter
+1. Mount CoreOS ISO
+1. Start VM
+
+## CoreOS Installation Steps
+CoreOS is a OS which was built specifically for hosting Docker containers; it not officially supported by Rancher server.
+
+* CoreOS Home: https://coreos.com/
+* CoreOS Official Documentation: https://coreos.com/os/docs/latest
+* CoreOS Quick Guide (Unoffical): www.liberidu.com/blog/2015/04/11/basic-newbie-install-coreos-on-virtualbox-getting-started-with-docker/
