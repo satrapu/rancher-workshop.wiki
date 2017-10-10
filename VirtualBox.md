@@ -72,3 +72,17 @@ CoreOS is a OS which was built specifically for hosting Docker containers; it no
 * CoreOS Home: https://coreos.com/
 * CoreOS Official Documentation: https://coreos.com/os/docs/latest
 * CoreOS Quick Guide (Unoffical): www.liberidu.com/blog/2015/04/11/basic-newbie-install-coreos-on-virtualbox-getting-started-with-docker/
+
+*Follow the steps below when creating one VM for hosting Rancher server and another one for hosting one Rancher agent, then, for each additional agent, just clone the VM hosting the first agent!*  
+
+1. Start VM from VirtualBox GUI
+1. Generate password inside cloud-config.yml file
+1. Edit cloud-config.yml file
+1. Cloud-config.yml contents
+1. Install CoreOS
+1. Shutdown machine
+1. Unmount CoreOS ISO from VirtualBox GUI
+1. Start VM from VirtualBox GUI
+1. Login using rancher/rancher (or the credentials you have previously set)
+1. Display VM IP v4 Address (something like 192.168....)
+1. Optionally, change the hostname accordingly
