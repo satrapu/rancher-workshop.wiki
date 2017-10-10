@@ -112,6 +112,7 @@ CoreOS is a OS which was built specifically for hosting Docker containers; it no
    sudo shutdown -h now
    ````
 1. Unmount CoreOS ISO from VirtualBox GUI
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/01/image2017-8-19_22-52-25.png)
 1. Start VM from VirtualBox GUI
 1. Login using rancher/rancher (or the credentials you have previously set)
 1. Display VM IP v4 Address (something like 192.168....)
