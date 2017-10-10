@@ -60,6 +60,8 @@ This page details how to setup a load balancer to distribute HTTP requests made 
 1. Do the same for dokuwiki-server service from dokuwiki2 stack, just change the phrase to "DokuWiki Instance #2"
    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-46-26.png)
 1. Go back to the load balancer URL and refresh the page several times; you should notice that each request is processed by a different DokuWiki instance, thus the load balancer is working and it's using the round-robin algorithm
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-48-57.png)
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-49-11.png)
 
 
 
