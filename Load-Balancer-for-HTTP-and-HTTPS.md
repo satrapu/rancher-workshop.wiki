@@ -29,6 +29,7 @@ This page details how to setup a load balancer to distribute HTTPS requests made
       1. Target: dokuwiki-server from stack dokuwiki1
       1. Port: 80
    1. Do the same for Service Rule 2, just change Target to dokuwiki-server from stack dokuwiki2
-
-
-
+1. Click the "Edit" button
+1. Go to the load balancer service and click the new "443/tcp" link from Ports field
+1. In case the certificate leads to the browser displaying a warning, just ignore it (for production, the load balancer should be reachable via a domain name which must be included inside the certificate)
+1. You should now see both DokuWiki instances over HTTPS
