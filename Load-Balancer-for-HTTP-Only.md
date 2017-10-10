@@ -54,8 +54,11 @@ This page details how to setup a load balancer to distribute HTTP requests made 
 1. Go to dokuwiki-server service from dokuwiki1 stack and click the Host IP link associated with Port 8081
    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-43-24.png)
 1. Create a page inside the DokuWiki instance
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-44-23.png)
 1. Add one phrase using Heading 1: DokuWiki Instance #1
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-46-44.png)
 1. Do the same for dokuwiki-server service from dokuwiki2 stack, just change the phrase to "DokuWiki Instance #2"
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-46-26.png)
 1. Go back to the load balancer URL and refresh the page several times; you should notice that each request is processed by a different DokuWiki instance, thus the load balancer is working and it's using the round-robin algorithm
 
 
