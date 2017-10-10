@@ -2,6 +2,9 @@ This page show the different ways one can use for creating hosts used for runnin
  
 *This workshop will make use of VMs created using Docker Machine.*  
 
+* [[Docker Machine|Docker Machine]]
+* [[VirtualBox|VirtualBox]]
+
 Docker Engine supports [plenty of platforms](https://docs.docker.com/engine/installation/#supported-platforms), but there are some operating systems built having in mind the specific purpose of acting as Docker container hosts.
 Here are some of them:
 * [boot2docker](http://boot2docker.io/)
