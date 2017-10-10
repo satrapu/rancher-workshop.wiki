@@ -6,14 +6,19 @@ This page details how to setup a load balancer to distribute HTTP requests made 
 1. Create 2 stacks based on DokuWiki catalog item
     1. The first one was created while performing [[07 - Create a Stack|07 - Create a Stack]]
     1. The second one should only contain minor differences
+       ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-11-42.png)
 1. Wait for the second stack to be created and started, then you should see they are running on different hosts
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-13-8.png)
 1. Go to menu → Stacks → User
 1. Click "Add Stack" button
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-14-4.png)
 1. Fill in the fields accordingly
     1. Name: load-balancer
-    1. Description: Load balancer to be used by all tgd environment services.
+    1. Description: Load balancer to be used by all tgd environment services.  
+  ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-15-3.png)
 1. Click "Create" button
 1. From the stack top right menu, select "Add Load Balancer Service"
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-16-59.png)
 1. Fill in the fields accordingly
    1. Add a Service Rule
        1. Access: Public
@@ -24,8 +29,10 @@ This page details how to setup a load balancer to distribute HTTP requests made 
        1. Target: dokuwiki-server from stack dokuwiki1
        1. Port: 80 (this is the container internal port, where its Apache process will listen for any incoming requests)
     1. Add another Service Rule with the same fields, just change Target to dokuwiki-server from stack dokuwiki2
+![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-19-30.png)
 1. Click the "Create" button
 1. This will fail, since we have 2 services on a host, trying to use the same port 80
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/a/image2017-8-20_20-24-54.png)
 1. Update both DokuWiki services to use a different HTTP port: 8081, respectively 8082
 1. Go to menu → Stacks → User
 1. Click the dokuwiki-server link from dokuwiki1 stack
