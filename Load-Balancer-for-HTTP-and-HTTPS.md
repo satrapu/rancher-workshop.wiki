@@ -8,7 +8,27 @@ This page details how to setup a load balancer to distribute HTTPS requests made
    1. Use the one provided by Docker Machine
       1. On Windows, this certificate is found here: %USER%\.docker\machine\certs\ca.pem, while its private key is found here: %USER%\.docker\machine\certs\ca-key.pem  
 
-*For production grade Rancher server, use VALID certificates!*  
-*For the purpose of this workshop, any certificate will do.*  
+    *For production grade Rancher server, use VALID certificates!*  
+    *For the purpose of this workshop, any certificate will do.*  
+1. Go to Rancher UI
+1. Go to menu → Infrastructure → Certificates
+1. Click "Add Certificate" button
+1. Fill in the field appropriately
+   1. Name: tgd
+   1. Description: Certificate to be used by the tgd load balancer.
+   1. Private Key: paste here the contents of the private key file
+   1. Certificate: paste here the contents of the certificate file
+1. Click the "Save" button
+1. Edit the [[Load Balancer for HTTP Only|Load Balancer for HTTP Only]] and add 2 new Service Rules, both using HTTPS protocol
+   1. Service Rule 1
+      1. Access: Public
+      1. Protocol: HTTPS
+      1. Request Host: leave empty
+      1. Port: 443 (the default port used for serving content over HTTPS)
+      1. Path: /
+      1. Target: dokuwiki-server from stack dokuwiki1
+      1. Port: 80
+   1. Do the same for Service Rule 2, just change Target to dokuwiki-server from stack dokuwiki2
+
 
 
