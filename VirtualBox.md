@@ -58,12 +58,19 @@ Storage on physical hard disk: Dynamically allocated
 ## VirtualBox VM Installation Steps
 *In case your host is running Windows 10 Pro + Hyper-V, please remove this hypervisor before running any VirtualBox VMs!*  
 1. Specify name and operating system
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/01/image2017-8-19_22-23-22.png)
 1. Specify file location
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/01/image2017-8-19_22-24-55.png)
 1. Specify amount of RAM
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/01/image2017-8-19_22-27-36.png)
 1. Specify number of CPU cores
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/01/image2017-8-19_22-29-20.png)
 1. Enable network adapter: NAT
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/01/image2017-8-19_22-26-18.png)
 1. Enable network adapter: Bridged Adapter
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/01/image2017-8-19_22-25-37.png)
 1. Mount CoreOS ISO
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/01/image2017-8-19_22-30-6.png)
 1. Start VM
 
 ## CoreOS Installation Steps
