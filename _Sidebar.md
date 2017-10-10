@@ -2,6 +2,8 @@
 * [[Prerequisites|Prerequisites]]
 * [[Basic Scenarios|Basic Scenarios]]
     * [[01 - Rancher Hosts Setup|01 - Rancher Hosts Setup]]
+        * [[Docker Machine|Docker Machine]]
+        * [[VirtualBox|VirtualBox]]
     * [[02 - Rancher Server Setup|02 - Rancher Server Setup]]
     * [[03 - Setup Access Control|03 - Setup Access Control]]
     * [[04 - Create a Rancher Environment|04 - Create a Rancher Environment]]
