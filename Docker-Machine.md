@@ -78,3 +78,26 @@ docker-machine ssh rs
 docker-machine ssh ra1
 docker-machine ssh ra2
 ````
+### Change Docker machine system parameters
+In case your Rancher server is keep showing an error page, check the rs machine logs.
+You might see:
+````bash
+...
+time="2017-08-20T16:29:03Z" level=info msg="Starting Catalog Service (port 8088, refresh interval 300 seconds)"
+fatal error: runtime: out of memory
+...
+````
+If this is the case, you may want to allocated more RAM to this machine.  
+````bash
+# stop VM
+docker-machine stop <DOCKER_MACHINE_NAME>
+ 
+# set number of CPU cores
+VBoxManage modifyvm <DOCKER_MACHINE_NAME> --cpus 2
+ 
+# set amount of RAM in MB
+VBoxManage modifyvm <DOCKER_MACHINE_NAME> --memory 4096
+ 
+# start VM
+docker-machine start <DOCKER_MACHINE_NAME>
+````
