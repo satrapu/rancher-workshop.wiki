@@ -72,6 +72,7 @@ Storage on physical hard disk: Dynamically allocated
 1. Mount CoreOS ISO
    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/01/image2017-8-19_22-30-6.png)
 1. Start VM
+   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/01/image2017-8-19_22-30-38.png)
 
 ## CoreOS Installation Steps
 CoreOS is a OS which was built specifically for hosting Docker containers; it not officially supported by Rancher server.
