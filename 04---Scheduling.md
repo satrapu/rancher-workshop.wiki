@@ -19,7 +19,10 @@ This page details how to ensure a container is run on a particular host by using
 
     ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/04/image2017-8-23_22-25-38.png)
 1. You should see an error
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/04/image2017-8-23_22-28-27.png)
 1. Delete the container and create a new one, but this time, set the color label to red
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/04/image2017-8-23_22-29-24.png)
 1. You should see that the container is running on host ra2, where color=red
-
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/04/image2017-8-23_22-30-18.png)
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/04/image2017-8-23_22-30-4.png)
 
