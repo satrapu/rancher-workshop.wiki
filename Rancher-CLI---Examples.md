@@ -79,14 +79,6 @@
 ## <a name="stack-by-name">Fetch Stack Details By Name</a>
     ````bash
     .\rancher.exe --url http://192.168.99.103:8080 --access-key 74FF92AEC4691F7D8AF4 --secret-key Kyw1kfNSJZXrSk8nK1f93P8bhxNMaPDEGEpsRPcT inspect dokuwiki1
-    ````      
-    
-## <a name="services-by-env">Fetch Services By Environment</a>  
-
-## <a name="service-by-name">Fetch Service Details By Name</a>  
-
-## <a name="service-id-by-name">Fetch Service ID By Name</a>  
-
-## <a name="service-name-by-id">Fetch Service Name By ID</a>  
+    ````
 
     
