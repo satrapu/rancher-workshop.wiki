@@ -1,6 +1,7 @@
 ## Table of Contents
 - [List All Available Commands](#all-commands)  
 - [Fetch All Hosts By Environment](#hosts-by-env) 
+- [Fetch All Stacks By Environment](#stacks-by-env)
 - [Fetch Stack Details By Name](#stack-by-name)
 - [Fetch Services By Environment](#services-by-env)
 - [Fetch Service Details By Name](#service-by-name)
