@@ -66,7 +66,8 @@ The purpose of this workshop is to provide a __basic__ understanding of [Rancher
   * Intuitive & easy to use
   * Homogeneous
   * Eye candy
-* And many other features!
+
+And many other features!
 
 ## <a name="why-rancher">Why Should I Use Rancher?</a>
 * Impressive feature list
