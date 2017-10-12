@@ -1,4 +1,14 @@
-## List All Available Commands
+## Table of Contents
+- [List All Available Commands](#all-commands)  
+- [Fetch All Hosts By Environment](#hosts-by-env) 
+- [Fetch Stack Details By Name](#stack-by-name)
+- [Fetch Services By Environment](#services-by-env)
+- [Fetch Service Details By Name](#service-by-name)
+- [Fetch Service ID By Name](#service-id-by-name)
+- [Fetch Service Name By ID](#service-name-by-id)
+
+## <a name="all-commands">List All Available Commands</a>
+
     .\rancher.exe
     Rancher CLI, managing containers one UTF-8 character at a time
  
@@ -48,10 +58,29 @@
     
      Run 'rancher COMMAND --help' for more information on a command.
 
-## Fetch All Hosts By Environment
-## Fetch All Stacks By Environment
-## Fetch Stack Details By Name
-## Fetch Services By Environment
-## Fetch Service Details By Name
-## Fetch Service ID By Name
-## Fetch Service Name By ID
+## <a name="hosts-by-env">Fetch All Hosts By Environment</a>
+   ````bash
+   .\rancher.exe --url http://192.168.99.103:8080 --access-key 74FF92AEC4691F7D8AF4 --secret-key Kyw1kfNSJZXrSk8nK1f93P8bhxNMaPDEGEpsRPcT hosts
+   # ID        HOSTNAME   STATE     CONTAINERS   IP               LABELS       DETAIL
+   # 1h3       ra2        active    11           192.168.99.103   color=red
+   # 1h4       ra1        active    11           192.168.99.102   color=blue
+   ````
+## <a name="stacks-by-env">Fetch All Stacks By Environment</a>
+   ````
+   .\rancher.exe --url http://192.168.99.103:8080 --access-key 74FF92AEC4691F7D8AF4 --secret-key Kyw1kfNSJZXrSk8nK1f93P8bhxNMaPDEGEpsRPcT stacks
+ 
+    # ID        NAME         STATE     CATALOG                            SERVICES   SYSTEM    DETAIL
+    # 1st9      dokuwiki1    healthy   catalog://community:dokuwiki:0     1          false
+    # 1st10     dokuwiki2    healthy   catalog://community:dokuwiki:0     1          false
+    # 1st11     weavescope   healthy   catalog://community:weavescope:0   2          false
+    ````
+
+## <a name="stack-by-name">Fetch Stack Details By Name</a>
+
+## <a name="services-by-env">Fetch Services By Environment</a>  
+
+## <a name="service-by-name">Fetch Service Details By Name</a>  
+
+## <a name="service-id-by-name">Fetch Service ID By Name</a>  
+
+## <a name="service-name-by-id">Fetch Service Name By ID</a>  
