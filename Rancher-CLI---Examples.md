@@ -83,6 +83,18 @@
 
 
 ## <a name="services-by-env">Fetch Services By Environment</a>  
+```bash
+# Rancher environment is passed via --env <ENVIRONMENT_ID>
+.\rancher.exe --url http://192.168.99.103:8080 --access-key 74FF92AEC4691F7D8AF4 --secret-key Kyw1kfNSJZXrSk8nK1f93P8bhxNMaPDEGEpsRPcT --env 1a7 ps
+ 
+# Command output
+# ID        TYPE                  NAME                                      IMAGE                               STATE     SCALE     SYSTEM    ENDPOINTS   DETAIL
+# 1s13      service               dokuwiki1/dokuwiki-server                 ununseptium/dokuwiki-docker         healthy   2/1       false
+# 1s13      sidekick              dokuwiki1/dokuwiki-server/dokuwiki-data   ununseptium/dokuwiki-docker         healthy   2/1       false
+# 1s14      service               dokuwiki2/dokuwiki-server                 ununseptium/dokuwiki-docker         healthy   2/1       false
+# 1s14      sidekick              dokuwiki2/dokuwiki-server/dokuwiki-data   ununseptium/dokuwiki-docker         healthy   2/1       false
+# 1s15      loadBalancerService   load-balancer/load-balancer               rancher/lb-service-haproxy:v0.7.6   healthy   1/1       false
+```
 
 ## <a name="service-by-name">Fetch Service Details By Name</a>  
 
