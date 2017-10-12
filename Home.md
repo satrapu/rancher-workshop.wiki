@@ -20,6 +20,7 @@ The purpose of this workshop is to provide a __basic__ understanding of [Rancher
         * Service [0, N]
           * Container [1, N]
         * Stand-alone container [0, N]
+
 ## Feature List
 ### Common Usage
 * Scalable, with almost no limits, but the cloud’s (and your wallet)
@@ -36,6 +37,7 @@ The purpose of this workshop is to provide a __basic__ understanding of [Rancher
 * Web API
 * Webhooks
   * Respond to outside world events
+
 ### Enterprise
 * Security
   * Audit
@@ -58,5 +60,22 @@ The purpose of this workshop is to provide a __basic__ understanding of [Rancher
   * Homogeneous
   * Eye candy
 * And many other features!
+
+## Why Should I Use Rancher?
+* Impressive feature list
+* Built having in mind the enterprise
+  * Documentation, HA, scalability, security, support, etc.
+* Allows better & easier project resource management 
+  * Do you know EXACTLY what VMs are you still using on your project?
+* Flexible container orchestration via its multiple supported engines
+  * One server, multiple environments: Cattle, k8s, etc.
+* Perfectly complements Jenkins or any other CI server
+  * Jenkins is an automation platform, not built for running complex container setup
+* Paradigm switch: request service instead of hardware 
+  * Run my app vs. gimme some VMs so I may run my app
+* Catalogs
+  * Opens the door for non-technical persons
+* Plenty of things to quickly make you productive
+  * Blog, documentation, videos, etc.
 
 
