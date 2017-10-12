@@ -34,4 +34,10 @@ Rancher Compose tool is a multi-host version of Docker Compose; it operates in t
     ```
     ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/06/image2017-8-27_22-27-2.png)
 1. Remove all services from stack "my-stack'
-
+    *This command will not remove the stack, only its services!*  
+    ```bash
+    .\rancher-compose.exe --url http://192.168.99.103:8080 --access-key 74FF92AEC4691F7D8AF4 --secret-key Kyw1kfNSJZXrSk8nK1f93P8bhxNMaPDEGEpsRPcT --file <RANCHER_WORKSHOP_HOME>\templates\alpine\0\docker-compose.yml rancher-file <RANCHER_WORKSHOP_HOME>\templates\alpine\0\rancher-compose.yml --env-file <RANCHER_WORKSHOP_HOME>\template\alpine\0\answers.txt --project-name my-custom-stack rm
+    # INFO[0000] [0/1] [alpine-3-5]: Deleting
+    # INFO[0000] [0/1] [alpine-3-5]: Deleted
+    ```
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/06/image2017-8-27_22-28-16.png)
