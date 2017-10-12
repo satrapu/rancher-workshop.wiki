@@ -102,5 +102,13 @@
 ```
 
 ## <a name="service-id-by-name">Fetch Service ID By Name</a>  
+```bash
+.\rancher.exe --url http://192.168.99.101:8080 --access-key F830A6D384AF8C497D19 --secret-key NERNbgVkmVhpHEfNyMRtDd9avbQzJePkJx1dLxg7 inspect --format '{{.id}}' dokuwiki1/dokuwiki-server
+# 1s13
+```
 
-## <a name="service-name-by-id">Fetch Service Name By ID</a>  
+## <a name="service-name-by-id">Fetch Service Name By ID</a> 
+```bash
+.\rancher.exe --url http://192.168.99.101:8080 --access-key F830A6D384AF8C497D19 --secret-key NERNbgVkmVhpHEfNyMRtDd9avbQzJePkJx1dLxg7 inspect --format '{{.name}}' 1s13
+# dokuwiki-server
+``` 
