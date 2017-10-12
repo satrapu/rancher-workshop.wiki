@@ -6,4 +6,20 @@ A webhook is an endpoint publicly available, so whenever Rancher should take a s
 1. Create stack my-stack, as documented here: [[Create and Destroy Stack & Services Using Rancher CLI|Create and Destroy Stack & Services Using Rancher CLI]]
 1. Go to Rancher UI
 1. Go to menu → API → Webhooks 
-
+1. Click the "Add Receiver" button
+1. Fill in the fields appropriately, then click the "Create" button
+    1. Name: scale-my-stack
+    1. Kind: Scale a service
+    1. Action: Scale Up
+    1. Target Service: alpine-3-5 from stack my-stack
+    1. By: 1
+    1. Minimum Scale: 1
+    1. Maximum Scale: 100
+1. See the newly added webhook
+1. Copy the trigger URL
+1. Open a terminal and run the following command 3 times
+   ```bash
+   curl -X POST "http://192.168.99.103:8080/v1-webhooks/endpoint?key=qIgRKbKri2MEUMoKU3hUC5uieK9DWYqbApw9VgGT&projectId=1a7"
+   ```
+   *Please make sure the URL above is put inside double quotes!*  
+1. Go to Rancher UI and you should see that my-stack contains 4 containers (the default one + 3 added by calling the webhook)
