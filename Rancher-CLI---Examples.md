@@ -59,27 +59,27 @@
     
      Run 'rancher COMMAND --help' for more information on a command.
 
-## <a name="hosts-by-env">Fetch All Hosts By Environment</a>
-   ````bash
-   .\rancher.exe --url http://192.168.99.103:8080 --access-key 74FF92AEC4691F7D8AF4 --secret-key Kyw1kfNSJZXrSk8nK1f93P8bhxNMaPDEGEpsRPcT hosts
-   # ID        HOSTNAME   STATE     CONTAINERS   IP               LABELS       DETAIL
-   # 1h3       ra2        active    11           192.168.99.103   color=red
-   # 1h4       ra1        active    11           192.168.99.102   color=blue
-   ````   
+## <a name="hosts-by-env">Fetch All Hosts By Environment</a>  
+```bash
+.\rancher.exe --url http://192.168.99.103:8080 --access-key 74FF92AEC4691F7D8AF4 --secret-key Kyw1kfNSJZXrSk8nK1f93P8bhxNMaPDEGEpsRPcT hosts
+# ID        HOSTNAME   STATE     CONTAINERS   IP               LABELS       DETAIL
+# 1h3       ra2        active    11           192.168.99.103   color=red
+# 1h4       ra1        active    11           192.168.99.102   color=blue
+```
    
 ## <a name="stacks-by-env">Fetch All Stacks By Environment</a>  
-    ````bash  
-    .\rancher.exe --url http://192.168.99.103:8080 --access-key 74FF92AEC4691F7D8AF4 --secret-key Kyw1kfNSJZXrSk8nK1f93P8bhxNMaPDEGEpsRPcT stacks
-    # ID        NAME         STATE     CATALOG                            SERVICES   SYSTEM    DETAIL
-    # 1st9      dokuwiki1    healthy   catalog://community:dokuwiki:0     1          false
-    # 1st10     dokuwiki2    healthy   catalog://community:dokuwiki:0     1          false
-    # 1st11     weavescope   healthy   catalog://community:weavescope:0   2          false  
-    ````
+```bash
+.\rancher.exe --url http://192.168.99.103:8080 --access-key 74FF92AEC4691F7D8AF4 --secret-key Kyw1kfNSJZXrSk8nK1f93P8bhxNMaPDEGEpsRPcT stacks
+# ID        NAME         STATE     CATALOG                            SERVICES   SYSTEM    DETAIL
+# 1st9      dokuwiki1    healthy   catalog://community:dokuwiki:0     1          false
+# 1st10     dokuwiki2    healthy   catalog://community:dokuwiki:0     1          false
+# 1st11     weavescope   healthy   catalog://community:weavescope:0   2          false  
+```
 
 ## <a name="stack-by-name">Fetch Stack Details By Name</a>
-    ````bash  
+
     .\rancher.exe --url http://192.168.99.103:8080 --access-key 74FF92AEC4691F7D8AF4 --secret-key Kyw1kfNSJZXrSk8nK1f93P8bhxNMaPDEGEpsRPcT inspect dokuwiki1
-    ````
+
 
 ## <a name="services-by-env">Fetch Services By Environment</a>  
 
