@@ -6,6 +6,7 @@ The purpose of this workshop is to provide a __basic__ understanding of [Rancher
   - [Common](#common)
   - [Enterprise](#enterprise)
 - [Why Should I Use Rancher?](#why-rancher)
+- [Alternatives](#alternatives)
 
 ## <a name="what-is">What Is Rancher?</a>
 * Rancher is a container management platform
@@ -85,5 +86,13 @@ And many other features!
   * Opens the door for non-technical persons
 * Plenty of things to quickly make you productive
   * Blog, documentation, videos, etc.
+
+## <a name="alternatives">Alternatives</a>
+* [Panamax](http://panamax.io/)
+* [Portworx](https://portworx.com/)
+* [Portainer](https://portainer.io/)
+* [Shipyard](https://shipyard-project.com/]
+* Others
+
 
 
