@@ -91,7 +91,7 @@ And many other features!
 * [Panamax](http://panamax.io/)
 * [Portworx](https://portworx.com/)
 * [Portainer](https://portainer.io/)
-* [Shipyard](https://shipyard-project.com/]
+* [Shipyard](https://shipyard-project.com/)
 * Others
 
 
