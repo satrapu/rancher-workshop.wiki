@@ -10,8 +10,11 @@ Make sure you visit the examples too:
 1. Go to Rancher UI  
 1. Go to menu → API → Keys  
 1. Click the Add Environment button and give the API key a meaningful name  
-1. Click the Create button and save the Access Key and Secret Key in a safe place for future references  
+     ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/05/image2017-8-23_22-46-6.png)
+1. Click the Create button and save the Access Key and Secret Key in a safe place for future references
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/05/image2017-8-23_22-46-52.png)  
 1. Go to the bottom right link "Download CLI" and click the appropriate Rancher CLI download link
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/05/image2017-8-23_22-39-56.png)
 1. Unzip the downloaded file (rancher-windows-386-v0.6.3.zip) somewhere on your machine
 1. Create a new Rancher environment
     ````bash
@@ -24,8 +27,11 @@ Make sure you visit the examples too:
     # In order to create a new environment, we need to use an Account API Key!
     ````
 1. Go to menu, API → Keys and click the Add Account API Key
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/05/image2017-8-23_22-59-33.png)
 1. Give the key a meaningful name and description and click the Create button
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/05/image2017-8-23_23-0-34.png)
 1. Click the Create button and save the Access Key and Secret Key in a safe place for future references
+    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/05/image2017-8-23_23-1-31.png)
 1. Re-run the command used for creating an environment and the result (the id of the newly created Rancher environment) should be printed inside the current terminal
     ````bash
     .\rancher.exe --url http://192.168.99.101:8080 --access-key 80805BE0AC79342F72C6 --secret-key PJygtZyy6RGcaBhKAF3cMmcU6dKMLFYfmYzvKq2S env create newEnvironment
