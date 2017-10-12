@@ -7,8 +7,8 @@
     Version: v0.6.3
  
     Options:
-      --debug                           Debug logging
-      --config value, -c value          Client configuration file (default ${HOME}/.rancher/cli.json)     [%RANCHER_CLIENT_CONFIG%]
+     --debug                           Debug logging
+     --config value, -c value          Client configuration file (default ${HOME}/.rancher/cli.json [%RANCHER_CLIENT_CONFIG%]
      --environment value, --env value  Environment name or ID [%RANCHER_ENVIRONMENT%]
      --url value                       Specify the Rancher API endpoint URL [%RANCHER_URL%]
      --access-key value                Specify Rancher API access key [%RANCHER_ACCESS_KEY%]
