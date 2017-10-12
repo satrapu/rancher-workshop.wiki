@@ -74,11 +74,4 @@
     # 1st9      dokuwiki1    healthy   catalog://community:dokuwiki:0     1          false
     # 1st10     dokuwiki2    healthy   catalog://community:dokuwiki:0     1          false
     # 1st11     weavescope   healthy   catalog://community:weavescope:0   2          false
-    ````  
-    
-## <a name="stack-by-name">Fetch Stack Details By Name</a>
-    ````bash
-    .\rancher.exe --url http://192.168.99.103:8080 --access-key 74FF92AEC4691F7D8AF4 --secret-key Kyw1kfNSJZXrSk8nK1f93P8bhxNMaPDEGEpsRPcT inspect dokuwiki1
     ````
-
-    
