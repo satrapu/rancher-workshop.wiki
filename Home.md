@@ -9,7 +9,7 @@ The purpose of this workshop is to provide a __basic__ understanding of [Rancher
 - [Alternatives](#alternatives)
 
 ## <a name="what-is">What Is Rancher?</a>
-* Rancher is a container management platform
+* [Rancher](http://rancher.com/rancher/) is a container management platform
 * Supports different orchestration engines
   * Cattle
     * Delegates the actual work to Rancher Compose (= multi-host aware Docker Compose)
