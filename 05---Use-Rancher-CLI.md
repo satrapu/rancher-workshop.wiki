@@ -4,8 +4,8 @@ This tool can be used to automate things, so that they may be invoked by a CI se
 *More information can be found [here](http://rancher.com/docs/rancher/v1.6/en/cli/) and [here](http://rancher.com/docs/rancher/v1.6/en/cli/commands/).*
   
 Make sure you visit the examples too:
-* Create and Destroy Stack & Services Using Rancher CLI  
-* Rancher CLI - Examples  
+* [[Create and Destroy Stack & Services Using Rancher CLI|Create and Destroy Stack & Services Using Rancher CLI]]
+* [[Rancher CLI - Examples|Rancher CLI - Examples]]
 
 1. Go to Rancher UI  
 1. Go to menu → API → Keys  
