@@ -7,6 +7,7 @@ The purpose of this workshop is to provide a __basic__ understanding of [Rancher
   - [Enterprise](#enterprise)
 - [Why Should I Use Rancher?](#why-rancher)
 - [Alternatives](#alternatives)
+- [Resources](#resources)
 
 ## <a name="what-is">What Is Rancher?</a>
 * [Rancher](http://rancher.com/rancher/) is a container management platform
@@ -94,5 +95,14 @@ And many other features!
 * [Shipyard](https://shipyard-project.com/)
 * Others
 
+## <a name="resources">Resources</a>
+* [GitHub](https://github.com/rancher/rancher/)
+* [Documentation](http://rancher.com/docs/rancher/v1.6/en/)
+* [Learning Bundle}(http://rancher.com/learn/)
+* [Support](http://rancher.com/support/)
+* [Blog](http://rancher.com/blog/)
+* [Forum](https://forums.rancher.com/)
+* [Youtube channel](https://www.youtube.com/channel/UCh5Xtp82q8wjijP8npkVTBA)
+* [Playground](https://try.rancher.com/)
 
 
