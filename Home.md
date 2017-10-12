@@ -1,6 +1,13 @@
 The purpose of this workshop is to provide a __basic__ understanding of [Rancher](http://rancher.com/rancher/) v1.x.
 
-## What Is Rancher?
+## Table of Contents
+- [What Is Rancher?](#what-is)  
+- [Feature List](#feature-list) 
+  - [Common](#common)
+  - [Enterprise](#enterprise)
+- [Why Should I Use Rancher?](#why-rancher)
+
+## <a name="what-is">What Is Rancher?</a>
 * Rancher is a container management platform
 * Supports different orchestration engines
   * Cattle
@@ -21,8 +28,8 @@ The purpose of this workshop is to provide a __basic__ understanding of [Rancher
           * Container [1, N]
         * Stand-alone container [0, N]
 
-## Feature List
-### Common Usage
+## <a name="feature-list">Feature List</a>
+### <a name="common">Common</a>
 * Scalable, with almost no limits, but the cloud’s (and your wallet)
 * Offers better hardware utilization
 * Dedicated VM vs Docker host
@@ -38,7 +45,7 @@ The purpose of this workshop is to provide a __basic__ understanding of [Rancher
 * Webhooks
   * Respond to outside world events
 
-### Enterprise
+### <a name="enterprise">Enterprise</a>
 * Security
   * Audit
   * Access control
@@ -61,7 +68,7 @@ The purpose of this workshop is to provide a __basic__ understanding of [Rancher
   * Eye candy
 * And many other features!
 
-## Why Should I Use Rancher?
+## <a name="why-rancher">Why Should I Use Rancher?</a>
 * Impressive feature list
 * Built having in mind the enterprise
   * Documentation, HA, scalability, security, support, etc.
