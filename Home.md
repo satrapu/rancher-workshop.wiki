@@ -1,5 +1,6 @@
 The purpose of this workshop is to provide a __basic__ understanding of [Rancher](http://rancher.com/rancher/) v1.x as a container management platform.
 
+## What Is Rancher?
 * Rancher is a container management platform
 * Supports different orchestration engines
   * Cattle
@@ -19,3 +20,43 @@ The purpose of this workshop is to provide a __basic__ understanding of [Rancher
         * Service [0, N]
           * Container [1, N]
         * Stand-alone container [0, N]
+## Feature List
+### Common Usage
+* Scalable, with almost no limits, but the cloud’s (and your wallet)
+* Offers better hardware utilization
+* Dedicated VM vs Docker host
+* Schedule workload via labels
+  * Fat to skinny hosts, they are all welcomed!
+* Container colocation via sidekick services
+* OOTB support for load balancing
+* Catalogs (= parameterized Docker Compose)
+  * OOTB catalogs
+  * Custom catalogs
+* Rancher CLI
+* Web API
+* Webhooks
+  * Respond to outside world events
+### Enterprise
+* Security
+  * Audit
+  * Access control
+    * LDAP, GitHub, etc.
+  * Secrets (experimental) 
+* High Availability
+* Supports different operating systems (with different level of feature coverage)
+  * General purpose modern Linux distributions
+    * RHEL/CentOS
+    * Ubuntu
+    * etc.
+  * Container hosting specialized OS
+    * Boot2docker
+      * Secrets not supported – see more [here](https://github.com/rancher/rancher/issues/7707#issuecomment-277841482)
+    * CoreOS
+    * RancherOS
+* UI
+  * Intuitive & easy to use
+  * Homogeneous
+  * Eye candy
+* And many other features!
+
+
