@@ -1,29 +1,21 @@
 The purpose of this workshop is to provide a __basic__ understanding of [Rancher](http://rancher.com/rancher/) v1.x as a container management platform.
 
-*WORK IN PROGRESS!!!*
-* [[Prerequisites|Prerequisites]]
-* [[Basic Scenarios|Basic Scenarios]]
-    * [[01 - Rancher Hosts Setup|01 - Rancher Hosts Setup]]
-        * [[Docker Machine|Docker Machine]]
-        * [[VirtualBox|VirtualBox]]
-    * [[02 - Rancher Server Setup|02 - Rancher Server Setup]]
-    * [[03 - Setup Access Control|03 - Setup Access Control]]
-    * [[04 - Create a Rancher Environment|04 - Create a Rancher Environment]]
-    * [[05 - Rancher Agents Setup|05 - Rancher Agents Setup]]
-    * [[06 - Run Standalone Container|06 - Run Standalone Container]]
-    * [[07 - Create a Stack|07 - Create a Stack]]
-    * [[08 - Create Stack From a Custom Catalog|08 - Create Stack From a Custom Catalog]]
-* [[Advanced Scenarios|Advanced Scenarios]]
-    * [[01 - Monitor an Environment|01 - Monitor an Environment]]
-    * [[02 - Use Secrets|02 - Use Secrets]]
-    * [[03 - Setup a Load Balancer|03 - Setup a Load Balancer]]
-       * [[Load Balancer for HTTP Only|Load Balancer for HTTP Only]]
-       * [[Load Balancer for HTTP and HTTPS|Load Balancer for HTTP and HTTPS]]
-       * [[Selector Rules|Selector Rules]]
-    * [[04 - Scheduling|04 - Scheduling]]
-    * [[05 - Use Rancher CLI|05 - Use Rancher CLI]]
-        * [[Create and Destroy Stack & Services Using Rancher CLI|Create and Destroy Stack & Services Using Rancher CLI]]
-        * [[Rancher CLI - Examples|Rancher CLI - Examples]]
-    * [[06 - Use Rancher Compose|06 - Use Rancher Compose]]
-    * [[07 - Use Web API|07 - Use Web API]]
-    * [[08 - Webhooks|08 - Webhooks]]
+* Rancher is a container management platform
+* Supports different orchestration engines
+  * Cattle
+    * Delegates the actual work to Rancher Compose (= multi-host aware Docker Compose)
+  * Docker Swarm
+  * Kubernetes 
+  * Mesos
+  * Windows (experimental support)
+* Able to schedule workload on a series of heterogeneous hosts grouped into environments
+  * On-premises machines: physical & virtual (OOTB support for vSphere)
+  * Cloud provided virtual machines (Amazon, Azure, Google Cloud, etc.)
+  * Can use custom Docker Machine driver
+* Groups containers into hierarchies
+  * Rancher Server
+    * Environment [1, N] 
+      * Stack [0, N]
+        * Service [0, N]
+          * Container [1, N]
+        * Stand-alone container [0, N]
