@@ -68,10 +68,21 @@
    ````   
    
 ## <a name="stacks-by-env">Fetch All Stacks By Environment</a>
-   ````bash
-   .\rancher.exe --url http://192.168.99.103:8080 --access-key 74FF92AEC4691F7D8AF4 --secret-key Kyw1kfNSJZXrSk8nK1f93P8bhxNMaPDEGEpsRPcT stacks
+    .\rancher.exe --url http://192.168.99.103:8080 --access-key 74FF92AEC4691F7D8AF4 --secret-key Kyw1kfNSJZXrSk8nK1f93P8bhxNMaPDEGEpsRPcT stacks
     # ID        NAME         STATE     CATALOG                            SERVICES   SYSTEM    DETAIL
     # 1st9      dokuwiki1    healthy   catalog://community:dokuwiki:0     1          false
     # 1st10     dokuwiki2    healthy   catalog://community:dokuwiki:0     1          false
-    # 1st11     weavescope   healthy   catalog://community:weavescope:0   2          false
+    # 1st11     weavescope   healthy   catalog://community:weavescope:0   2          false  
+
+## <a name="stack-by-name">Fetch Stack Details By Name</a>
+    ````bash
+    .\rancher.exe --url http://192.168.99.103:8080 --access-key 74FF92AEC4691F7D8AF4 --secret-key Kyw1kfNSJZXrSk8nK1f93P8bhxNMaPDEGEpsRPcT inspect dokuwiki1
     ````
+
+## <a name="services-by-env">Fetch Services By Environment</a>  
+
+## <a name="service-by-name">Fetch Service Details By Name</a>  
+
+## <a name="service-id-by-name">Fetch Service ID By Name</a>  
+
+## <a name="service-name-by-id">Fetch Service Name By ID</a>  
