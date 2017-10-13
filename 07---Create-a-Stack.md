@@ -6,7 +6,7 @@ Usually, one would associate a stack with an application and the stack services 
 
 1. Go to Rancher UI
 1. Go to menu → Stacks
-<a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/basic/07/image2017-8-20_16-29-58.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/07/image2017-8-20_16-29-58.png"/></a>
+  ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/07/image2017-8-20_16-29-58.png)
 1. Click "Browse Catalog" button
 1. Take a look all those catalog items ...
 1. Search catalog by "DokuWiki"
