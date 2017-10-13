@@ -103,7 +103,7 @@ And many other features!
 * [Support](http://rancher.com/support/)
 * [Blog](http://rancher.com/blog/)
 * [Forum](https://forums.rancher.com/)
-* [Youtube channel](https://www.youtube.com/channel/UCh5Xtp82q8wjijP8npkVTBA)
+* [YouTube channel](https://www.youtube.com/channel/UCh5Xtp82q8wjijP8npkVTBA)
 * [Playground](https://try.rancher.com/)
 
 
