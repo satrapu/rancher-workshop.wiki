@@ -56,14 +56,14 @@ The purpose of this workshop is to provide a __basic__ understanding of [Rancher
 * High Availability
 * Supports different operating systems (with different level of feature coverage)
   * General purpose modern Linux distributions
-    * RHEL/CentOS
-    * Ubuntu
+    * [RHEL](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux)/[CentOS](https://www.centos.org/)
+    * [Ubuntu](https://www.ubuntu.com/)
     * etc.
   * Container hosting specialized OS
-    * Boot2docker
+    * [Boot2docker](http://boot2docker.io/)
       * Secrets not supported – see more [here](https://github.com/rancher/rancher/issues/7707#issuecomment-277841482)
-    * CoreOS
-    * RancherOS
+    * [CoreOS](https://coreos.com/)
+    * [RancherOS](http://rancher.com/rancher-os/)
 * UI
   * Intuitive & easy to use
   * Homogeneous
