@@ -96,7 +96,8 @@ And many other features!
 * Others
 
 ## <a name="resources">Resources</a>
-* [GitHub](https://github.com/rancher/rancher/)
+* [Source Code](https://github.com/rancher/rancher/)
+* [Releases](https://github.com/rancher/rancher/releases/)
 * [Documentation](http://rancher.com/docs/rancher/v1.6/en/)
 * [Learning Bundle](http://rancher.com/learn/)
 * [Support](http://rancher.com/support/)
