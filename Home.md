@@ -34,7 +34,7 @@ The purpose of this workshop is to provide a __basic__ understanding of [Rancher
 ### <a name="common">Common</a>
 * Scalable, with almost no limits, but the cloud’s (and your wallet)
 * Offers better hardware utilization
-* Dedicated VM vs Docker host
+    * Dedicated VM vs Docker host
 * Schedule workload via labels
   * Fat to skinny hosts, they are all welcomed!
 * Container colocation via sidekick services
