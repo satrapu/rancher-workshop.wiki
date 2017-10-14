@@ -3,7 +3,7 @@ A webhook is an endpoint publicly available, so whenever Rancher should take a s
 
 *More information can be found [here](http://rancher.com/docs/rancher/v1.6/en/cattle/webhook-service/).* 
 
-1. Create stack my-stack, as documented here: [[Create and Destroy Stack & Services Using Rancher CLI|Create and Destroy Stack & Services Using Rancher CLI]]
+1. Create stack my-stack, as documented here: [[Create and Destroy Stack and Services Using Rancher CLI|Create and Destroy Stack and Services Using Rancher CLI]]
 1. Go to Rancher UI
 1. Go to menu → API → Webhooks 
     ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/08/image2017-8-27_23-7-57.png)
