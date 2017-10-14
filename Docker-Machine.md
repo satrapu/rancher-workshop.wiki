@@ -55,7 +55,7 @@ docker-machine create -d virtualbox --virtualbox-boot2docker-url https://release
 ### Create Rancher agent #1 Docker machine
 ```bash
 docker-machine create -d virtualbox --virtualbox-boot2docker-url https://releases.rancher.com/os/v1.0.4/rancheros.iso --virtualbox-cpu-count 2 --virtualbox-memory 2048 --virtualbox-disk-size 20000 ra1
-````
+```
 
 ### Create Rancher agent #2 Docker machine
 ```bash

@@ -17,7 +17,7 @@ Make sure you visit the examples too:
     <a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/advanced/05/image2017-8-23_22-39-56.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/05/image2017-8-23_22-39-56.png" /></a>
 1. Unzip the downloaded file (rancher-windows-386-v0.6.3.zip) somewhere on your machine
 1. Create a new Rancher environment
-    ````bash
+    ```bash
     # Rancher environment is passed via --env <ENVIRONMENT_ID>
     .\rancher.exe --url http://192.168.99.101:8080 --access-key F830A6D384AF8C497D19 --secret-key NERNbgVkmVhpHEfNyMRtDd9avbQzJePkJx1dLxg7 env create newEnvironment
 
@@ -25,7 +25,7 @@ Make sure you visit the examples too:
     # FATA[0000] Resource type [project] is not creatable  
     # This happens since we're using an environment API key which grants access only to the resources of a specific environment.  
     # In order to create a new environment, we need to use an Account API Key!
-    ````
+    ```
 1. Go to menu, API → Keys and click the Add Account API Key
     <a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/advanced/05/image2017-8-23_22-59-33.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/05/image2017-8-23_22-59-33.png" /></a>
 1. Give the key a meaningful name and description and click the Create button
@@ -33,8 +33,8 @@ Make sure you visit the examples too:
 1. Click the Create button and save the Access Key and Secret Key in a safe place for future references
     <a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/advanced/05/image2017-8-23_23-1-31.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/05/image2017-8-23_23-1-31.png" /></a>
 1. Re-run the command used for creating an environment and the result (the id of the newly created Rancher environment) should be printed inside the current terminal
-    ````bash
+    ```bash
     .\rancher.exe --url http://192.168.99.101:8080 --access-key 80805BE0AC79342F72C6 --secret-key PJygtZyy6RGcaBhKAF3cMmcU6dKMLFYfmYzvKq2S env create newEnvironment
     # 1a28
-    ````
+    ```
 1. As an exercise, use Rancher CLI commands for creating some of the Rancher objects you have previously created via Rancher UI

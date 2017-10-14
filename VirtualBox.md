@@ -85,15 +85,15 @@ CoreOS is a OS which was built specifically for hosting Docker containers; it no
 
 1. Start VM from VirtualBox GUI
 1. Generate password inside cloud-config.yml file
-    ````bash
+    ```bash
     sudo openssl passwd -1 > cloud-config-file
-    ````
+    ```
 1. Edit cloud-config.yml file
    ```bash
    vi cloud-config.yml
-   ````
+   ```
 1. Cloud-config.yml contents
-    ````javascript
+    ```javascript
     #cloud-config
       
     users:
@@ -102,28 +102,28 @@ CoreOS is a OS which was built specifically for hosting Docker containers; it no
       groups:
       - sudo
       - docker
-   ````
+   ```
 1. Install CoreOS
-   ````bash
+   ```bash
    sudo coreos-install -d /dev/sda -C stable -c cloud-config.yml
-   ````
+   ```
 1. Shutdown machine
-   ````bash
+   ```bash
    sudo shutdown -h now
-   ````
+   ```
 1. Unmount CoreOS ISO from VirtualBox GUI
    <a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/basic/01/image2017-8-19_22-52-25.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/01/image2017-8-19_22-52-25.png" /></a>
 1. Start VM from VirtualBox GUI
 1. Login using rancher/rancher (or the credentials you have previously set)
 1. Display VM IP v4 Address (something like 192.168....)
-   ````bash
+   ```bash
    ip addr | less
-   ````
+   ```
 1. Optionally, change the hostname accordingly
-   ````bash
+   ```bash
    sudo vi /etc/hostname
      
    # add the new hostname, e.g. rs for Rancher server host or ra1 for Rancher agent #1 host
      
    sudo reboot
-   ````
+   ```
