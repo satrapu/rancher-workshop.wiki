@@ -20,7 +20,7 @@
         * [[Selector Rules|Selector Rules]]
     * [[04 - Scheduling|04 - Scheduling]]
     * [[05 - Use Rancher CLI|05 - Use Rancher CLI]]
-        * [[Create and Destroy Stack & Services Using Rancher CLI|Create and Destroy Stack & Services Using Rancher CLI]]
+        * [[Create and Destroy Stack and Services Using Rancher CLI|Create and Destroy Stack and Services Using Rancher CLI]]
         * [[Rancher CLI - Examples|Rancher CLI - Examples]]
     * [[06 - Use Rancher Compose|06 - Use Rancher Compose]]
     * [[07 - Use Web API|07 - Use Web API]]
