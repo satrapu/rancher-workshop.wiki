@@ -1,4 +1,6 @@
-The purpose of this workshop is to provide a __basic__ understanding of [Rancher](http://rancher.com/rancher/) v1.x.
+The purpose of this workshop is to provide a __basic__ understanding of [Rancher](http://rancher.com/rancher/) v1.x.  
+
+*All commands found inside this workshop were executed inside a Git Bash terminal, running on a Windows 10 Pro machine with Docker for Windows and VirtualBox.*
 
 ## Table of Contents
 - [What Is Rancher?](#what-is)  
