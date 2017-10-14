@@ -11,7 +11,7 @@ This OS was built specifically for hosting Docker containers and it's officially
 * All versions can be found here: https://github.com/rancher/os/releases  
 
 You can control a RancherOS instance via ros command:
-````bash
+```bash
 $ sudo ros
 # NAME:
 #   ros - Control and configure RancherOS
@@ -40,7 +40,7 @@ $ sudo ros
 #GLOBAL OPTIONS:
 #   --help, -h     show help
 #   --version, -v  print the version
-````
+```
 
 ## Create VMs Using Docker Machine
 
@@ -48,47 +48,47 @@ $ sudo ros
 *On Windows, please run docker-machine as admin!*  
 
 ### Create Rancher server Docker machine
-````bash
+```bash
 docker-machine create -d virtualbox --virtualbox-boot2docker-url https://releases.rancher.com/os/v1.0.4/rancheros.iso --virtualbox-cpu-count 2 --virtualbox-memory 2048 --virtualbox-disk-size 10000 rs
-````
+```
 
 ### Create Rancher agent #1 Docker machine
-````bash
+```bash
 docker-machine create -d virtualbox --virtualbox-boot2docker-url https://releases.rancher.com/os/v1.0.4/rancheros.iso --virtualbox-cpu-count 2 --virtualbox-memory 2048 --virtualbox-disk-size 20000 ra1
 ````
 
 ### Create Rancher agent #2 Docker machine
-````bash
+```bash
 docker-machine create -d virtualbox --virtualbox-boot2docker-url https://releases.rancher.com/os/v1.0.4/rancheros.iso --virtualbox-cpu-count 2 --virtualbox-memory 2048 --virtualbox-disk-size 20000 ra2
-````
+```
 
 ### Get Docker machine IP address
 In order to obtain the IP address of a VM created via docker-machine, run the following command:
-````bash
+```bash
 # Solution #1
 docker-machine ip <DOCKER_MACHINE_NAME>
  
 # Solution #2
 docker-machine inspect <DOCKER_MACHINE_NAME> --format={{.Driver.IPAddress}}
-````
+```
 
 ### Connect to Docker machine via SSH
-````bash
+```bash
 docker-machine ssh rs
 docker-machine ssh ra1
 docker-machine ssh ra2
-````
+```
 ### Change Docker machine system parameters
 In case your Rancher server is keep showing an error page, check the rs machine logs.
 You might see:
-````bash
+```bash
 ...
 time="2017-08-20T16:29:03Z" level=info msg="Starting Catalog Service (port 8088, refresh interval 300 seconds)"
 fatal error: runtime: out of memory
 ...
-````
+```
 If this is the case, you may want to allocated more RAM to this machine.  
-````bash
+```bash
 # stop VM
 docker-machine stop <DOCKER_MACHINE_NAME>
  
@@ -100,4 +100,4 @@ VBoxManage modifyvm <DOCKER_MACHINE_NAME> --memory 4096
  
 # start VM
 docker-machine start <DOCKER_MACHINE_NAME>
-````
+```
