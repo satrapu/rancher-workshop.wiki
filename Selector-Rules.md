@@ -4,9 +4,9 @@ This page details how to setup a load balancer to distribute requests made again
 
 1. Go to Rancher UI
 1. Upgrade service dokuwiki1 by adding one label: dokuwiki=blue
-    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/c/image2017-8-23_22-17-37.png)
+    <a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/advanced/03/c/image2017-8-23_22-17-37.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/c/image2017-8-23_22-17-37.png" /></a>
 1. Upgrade service dokuwiki2 by adding one label: dokuwiki=red
-    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/c/image2017-8-23_22-17-50.png)
+    <a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/advanced/03/c/image2017-8-23_22-17-50.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/c/image2017-8-23_22-17-50.png" /></a>
 1. Edit the [[Load Balancer for HTTP and HTTPS|Load Balancer for HTTP and HTTPS]] and add 2 Selector Rules
    1. Selector Rule 1
       1. Access: Public
@@ -17,13 +17,13 @@ This page details how to setup a load balancer to distribute requests made again
       1. Target: dokuwiki=blue
       1. Port: 80
     1. Do the same for Selector Rule 2, just change Target to dokuwiki=red
-    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/c/image2017-8-23_22-10-5.png)
+    <a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/advanced/03/c/image2017-8-23_22-10-5.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/c/image2017-8-23_22-10-5.png" /></a>
 1. Click the "Edit" button
 1. Go to the load balancer service and click the new "4443/tcp" link from Ports field
-   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/c/image2017-8-23_22-13-45.png)
+   <a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/advanced/03/c/image2017-8-23_22-13-45.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/c/image2017-8-23_22-13-45.png" /></a>
 1. You should now see both DokuWiki instances over HTTPS
 1. Edit once again the load balancer and modify Selector Rule 1, by changing Target to dokuwiki=yellow
-   ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/c/image2017-8-23_22-16-50.png)
+   <a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/advanced/03/c/image2017-8-23_22-16-50.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/03/c/image2017-8-23_22-16-50.png" /></a>
 1. Click the "Edit" button
 1. Go to the load balancer service and click the new "4443/tcp" link from Ports field
 1. Try refreshing the page several times and you will notice DokuWiki Instance #1 no longer appears

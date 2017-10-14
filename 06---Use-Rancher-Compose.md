@@ -12,7 +12,7 @@ Rancher Compose tool is a multi-host version of Docker Compose; it operates in t
     ```
 1. Go to Rancher UI
 1. Go to the bottom right link "Download CLI" and click the appropriate Rancher Compose download link
-    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/06/image2017-8-27_22-1-59.png)
+    <a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/advanced/06/image2017-8-27_22-1-59.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/06/image2017-8-27_22-1-59.png" /></a>
 1. Unzip the downloaded file (rancher-compose-windows-386-v0.12.5.zip) somewhere on your machine
 1. Open a terminal from where you can run Rancher Compose commands
 1. Create stack named "my-stack" in a given environment, and then start it
@@ -25,14 +25,14 @@ Rancher Compose tool is a multi-host version of Docker Compose; it operates in t
     # INFO[0000] [0/1] [alpine-3-5]: Starting
     # INFO[0004] [1/1] [alpine-3-5]: Started
     ```
-    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/06/image2017-8-27_22-28-54.png)
+    <a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/advanced/06/image2017-8-27_22-28-54.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/06/image2017-8-27_22-28-54.png" /></a>
 1. Stop stack "my-stack"
     ```bash
     .\rancher-compose.exe --url http://192.168.99.103:8080 --access-key 74FF92AEC4691F7D8AF4 --secret-key Kyw1kfNSJZXrSk8nK1f93P8bhxNMaPDEGEpsRPcT --file <RANCHER_WORKSHOP_HOME>\templates\alpine\0\docker-compose.yml rancher-file <RANCHER_WORKSHOP_HOME>\templates\alpine\0\rancher-compose.yml --env-file <RANCHER_WORKSHOP_HOME>\template\alpine\0\answers.txt --project-name my-custom-stack stop
     # INFO[0000] [0/1] [alpine-3-5]: Stopping
     # INFO[0000] [0/1] [alpine-3-5]: Stopped
     ```
-    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/06/image2017-8-27_22-27-2.png)
+    <a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/advanced/06/image2017-8-27_22-27-2.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/06/image2017-8-27_22-27-2.png" /></a>
 1. Remove all services from stack "my-stack'  
     *This command will not remove the stack, only its services!*  
     ```bash
@@ -40,4 +40,4 @@ Rancher Compose tool is a multi-host version of Docker Compose; it operates in t
     # INFO[0000] [0/1] [alpine-3-5]: Deleting
     # INFO[0000] [0/1] [alpine-3-5]: Deleted
     ```
-    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/06/image2017-8-27_22-28-16.png)
+    <a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/advanced/06/image2017-8-27_22-28-16.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/advanced/06/image2017-8-27_22-28-16.png" /></a>

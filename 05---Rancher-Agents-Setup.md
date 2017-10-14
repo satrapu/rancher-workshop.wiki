@@ -6,7 +6,7 @@ A Rancher agent is a Docker host which runs one or more containers.
 1. Go to Rancher UI
 1. Select "tgd" environment, if it's not already the selected one
 1. Go to menu → Infrastructure → Hosts → click "Add Host" button
-![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/05/image2017-8-20_16-9-50.png)
+<a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/basic/05/image2017-8-20_16-9-50.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/05/image2017-8-20_16-9-50.png" /></a>
 1. Copy the above selected text
 1. Connect to the VM to host Rancher agent #1 using ssh   
     ````bash
@@ -29,4 +29,4 @@ A Rancher agent is a Docker host which runs one or more containers.
     ````
 1. Go to Rancher UI
 1. Go to menu → Infrastructure → Hosts and you should see 2 hosts: ra1 and ra2, registered to "tgd" environment
-![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/05/image2017-8-20_16-13-47.png)
+<a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/basic/05/image2017-8-20_16-13-47.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/05/image2017-8-20_16-13-47.png" /></a>

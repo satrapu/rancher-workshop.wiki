@@ -5,21 +5,21 @@ Catalogs allow packing complex Docker Compose setups which can easily be started
 
 1. Go to Rancher UI
 1. Go to menu → Catalog → All
-![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/08/image2017-8-21_22-26-11.png)
+<a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/basic/08/image2017-8-21_22-26-11.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/08/image2017-8-21_22-26-11.png" /></a>
 1. Click the top right "Manage" button
-![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/08/image2017-8-21_22-26-47.png)
+<a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/basic/08/image2017-8-21_22-26-47.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/08/image2017-8-21_22-26-47.png" /></a>
 1. Click the "Add Catalog" link and fill in the fields accordingly
     1. Name: tgd
     1. URL: [https://github.com/satrapu/rancher-workshop.git](https://github.com/satrapu/rancher-workshop.git)
     1. Branch: master  
 
-    ![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/08/image2017-8-21_22-28-11.png)
+    <a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/basic/08/image2017-8-21_22-28-11.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/08/image2017-8-21_22-28-11.png" /></a>
 1. Click "Save" button and you should now see a new catalog, "tgd"
-![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/08/image2017-8-21_22-29-50.png)
+<a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/basic/08/image2017-8-21_22-29-50.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/08/image2017-8-21_22-29-50.png" /></a>
 1. Filter catalog items by text "Alpine"
-![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/08/image2017-8-21_22-30-23.png)
+<a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/basic/08/image2017-8-21_22-30-23.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/08/image2017-8-21_22-30-23.png" /></a>
 1. Click "View Details"
 1. Fill in the mandatory and optional fields as you see fit; play around to see how this UI behaves
-![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/08/image2017-8-21_22-31-32.png)
+<a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/basic/08/image2017-8-21_22-31-32.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/08/image2017-8-21_22-31-32.png" /></a>
 1. Click the "Launch" button and see the new stack being created and started
-![](https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/08/image2017-8-21_22-33-6.png)
+<a href="https://raw.githubusercontent.com/satrapu/rancher-workshop/master/images/scenarios/basic/08/image2017-8-21_22-33-6.png" target="_blank"><img src="https://github.com/satrapu/rancher-workshop/blob/master/images/scenarios/basic/08/image2017-8-21_22-33-6.png" /></a>
