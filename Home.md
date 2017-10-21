@@ -30,7 +30,7 @@ The purpose of this workshop is to provide a __basic__ understanding of [Rancher
       * Stack [0, N]
         * Service [0, N]
           * Container [1, N]
-        * Stand-alone container [0, N]
+      * Stand-alone container [0, N]
 
 ## <a name="feature-list">Feature List</a>
 ### <a name="common">Common</a>
