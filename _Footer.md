@@ -1,1 +1,1 @@
- [![iQuest Logo](https://github.com/satrapu/rancher-workshop/blob/master/images/iquest-footer.jpg)](http://www.iquestgroup.com/en/)
+ [![iQuest Logo](https://github.com/satrapu/rancher-workshop/blob/master/images/iquest-footer.jpg)](https://www.iquestgroup.com/)
